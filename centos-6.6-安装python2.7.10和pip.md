@@ -4,7 +4,7 @@
 
 1，更新gcc：
 
-**yum -y install gcc**
+    **yum -y install gcc**
 
 提示 ：
 
@@ -15,12 +15,12 @@ Another app is currently holding the yum lock; waiting for it to exit...
 
 2，为了安装setuptools，要需要安装zlib：
 
-yum install zlib zlib-dev  
+    yum install zlib zlib-dev  
 2.1，为在python编译时加入ssl模块，yum安装openssl和openssl-devel:
 
-yum install openssl
+    yum install openssl
 
-yum install openssl-devel
+    yum install openssl-devel
 2.2，为了防止出现 import zlib找不到的情况，复制文件：
 
 cp /usr/lib64/python2.6/lib-dynload/zlibmodule.so /usr/local/lib/python2.7/lib-dynload
