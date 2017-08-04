@@ -4,7 +4,8 @@
 
 1，更新gcc：
 
-yum -y install gcc
+**yum -y install gcc**
+
 提示 ：
 
 Loaded plugins: fastestmirror, refresh-packagekit, security
